@@ -1,5 +1,5 @@
-About perseo_perturbations-feedstock
-====================================
+About ['perseo_perturbations']-feedstock
+=================
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/perseo_perturbations-feedstock/blob/main/LICENSE.txt)
 
@@ -83,12 +83,12 @@ Current release info
 
 | Name | Downloads | Version | Platforms |
 | --- | --- | --- | --- |
-| [![Conda Recipe](https://img.shields.io/badge/recipe-perseo__perturbations-green.svg)](https://anaconda.org/conda-forge/perseo_perturbations) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/perseo_perturbations.svg)](https://anaconda.org/conda-forge/perseo_perturbations) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/perseo_perturbations.svg)](https://anaconda.org/conda-forge/perseo_perturbations) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/perseo_perturbations.svg)](https://anaconda.org/conda-forge/perseo_perturbations) |
+| [![Conda Recipe](https://img.shields.io/badge/recipe-perseo--perturbations-green.svg)](https://anaconda.org/conda-forge/perseo-perturbations) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/perseo-perturbations.svg)](https://anaconda.org/conda-forge/perseo-perturbations) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/perseo-perturbations.svg)](https://anaconda.org/conda-forge/perseo-perturbations) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/perseo-perturbations.svg)](https://anaconda.org/conda-forge/perseo-perturbations) |
 
-Installing perseo_perturbations
-===============================
+Installing ['perseo_perturbations']
+============
 
-Installing `perseo_perturbations` from the `conda-forge` channel can be achieved by adding `conda-forge` to your channels with:
+Installing `['perseo_perturbations']` from the `conda-forge` channel can be achieved by adding `conda-forge` to your channels with:
 
 ```
 conda config --add channels conda-forge
@@ -102,7 +102,7 @@ How to use
 <summary>With conda</summary>
 
 ```
-conda install perseo_perturbations
+conda install perseo-perturbations
 ```
 
 </details>
@@ -111,7 +111,7 @@ conda install perseo_perturbations
 <summary>With mamba</summary>
 
 ```
-mamba install perseo_perturbations
+mamba install perseo-perturbations
 ```
 
 </details>
@@ -121,9 +121,9 @@ mamba install perseo_perturbations
 
 ```
 # for adding to your local project
-pixi add perseo_perturbations
+pixi add perseo-perturbations
 # for installing globally
-pixi global install perseo_perturbations
+pixi global install perseo-perturbations
 ```
 
 </details>
@@ -131,13 +131,13 @@ pixi global install perseo_perturbations
 Search package versions
 -----------------------
 
-It is possible to list all of the versions of `perseo_perturbations` available on your platform:
+It is possible to list all of the versions of `perseo-perturbations` available on your platform:
 
 <details>
 <summary>With conda</summary>
 
 ```
-conda search perseo_perturbations --channel conda-forge
+conda search perseo-perturbations --channel conda-forge
 ```
 
 </details>
@@ -146,7 +146,7 @@ conda search perseo_perturbations --channel conda-forge
 <summary>With mamba</summary>
 
 ```
-mamba search perseo_perturbations --channel conda-forge
+mamba search perseo-perturbations --channel conda-forge
 ```
 
 </details>
@@ -155,7 +155,7 @@ mamba search perseo_perturbations --channel conda-forge
 <summary>With pixi</summary>
 
 ```
-pixi search perseo_perturbations --channel conda-forge
+pixi search perseo-perturbations --channel conda-forge
 ```
 
 </details>
@@ -165,13 +165,13 @@ pixi search perseo_perturbations --channel conda-forge
 
 ```
 # Search all versions available on your platform:
-mamba repoquery search perseo_perturbations --channel conda-forge
+mamba repoquery search perseo-perturbations --channel conda-forge
 
-# List packages depending on `perseo_perturbations`:
-mamba repoquery whoneeds perseo_perturbations --channel conda-forge
+# List packages depending on `perseo-perturbations`:
+mamba repoquery whoneeds perseo-perturbations --channel conda-forge
 
-# List dependencies of `perseo_perturbations`:
-mamba repoquery depends perseo_perturbations --channel conda-forge
+# List dependencies of `perseo-perturbations`:
+mamba repoquery depends perseo-perturbations --channel conda-forge
 ```
 
 </details>
@@ -217,17 +217,17 @@ Terminology
                   produce the finished article (built conda distributions)
 
 
-Updating perseo_perturbations-feedstock
-=======================================
+Updating ['perseo_perturbations']-feedstock
+====================
 
-If you would like to improve the perseo_perturbations recipe or build a new
+If you would like to improve the ['perseo_perturbations'] recipe or build a new
 package version, please fork this repository and submit a PR. Upon submission,
 your changes will be run on the appropriate platforms to give the reviewer an
 opportunity to confirm that the changes result in a successful build. Once
 merged, the recipe will be re-built and uploaded automatically to the
 `conda-forge` channel, whereupon the built conda packages will be available for
 everybody to install and use from the `conda-forge` channel.
-Note that all branches in the conda-forge/perseo_perturbations-feedstock are
+Note that all branches in the conda-forge/['perseo_perturbations']-feedstock are
 immediately built and any created packages are uploaded, so PRs should be based
 on branches in forks, and branches in the main repository should only be used to
 build distinct package versions.
