@@ -4,7 +4,7 @@ context:
   version: 1.0.0
 
 package:
-  name: perseo_perturbations
+  name: perseo-perturbations
   version: ${{ version }}
 
 source:
@@ -67,5 +67,7 @@ about:
   license_file: LICENSE.txt
 
 extra:
+  feedstock-name:
+    - perseo_perturbations
   recipe-maintainers:
     - matteoaletti
